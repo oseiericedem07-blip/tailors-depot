@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailor's Depot - Fabrics, Notions & Sewing Equipments</title>
+    <meta name="description" content="Shop industrial & domestic sewing machines, quality fabrics, threads, zippers, and tailoring tools.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="images/favicon.jpeg?v=3" type="image/jpeg">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a href="index.html" class="logo">Tailor's Depot</a>
+            <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+            <nav class="nav-links">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="#about">About</a>
+            </nav>
+            <button class="cart-btn" data-cart-open aria-label="Open cart">Cart <span class="badge" data-cart-count>0</span></button>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="eyebrow">Everything You Need To Stitch, Sew, and Create-All Under One Roof.</p>
+                    <h1>Fabrics, Notion & Industrial Sewing Equipments</h1>
+                    <p class="lead">Welcome to Tailor’s Depot. From industrial and domestic sewing machines to quality fabrics, threads, and essential haberdashery, we supply tailors, fashion designers, and sewing enthusiasts with reliable tools and materials.</p>
+                    <div class="hero-actions">
+                        <a href="shop.html" class="btn">Browse catalog→</a>
+                        <a href="#featured" class="btn btn-ghost">Explore bestsellers</a>
+                    </div>
+                </div>
+                <div class="hero-art" aria-hidden="true">
+                    <div class="b1ob b1"></div>
+                    <div class="b1ob b2"></div>
+                    <div class="b1ob b3"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="perks">
+            <div class="container perks-grid">
+                <div><strong>Workshop essentials</strong><span>Fabrics, threads, and durable machines</span></div>
+                <div><strong>Organised categories</strong><span>Find textiles, trims, and tools in seconds</span></div>
+                <div><strong>Built to last</strong><span>Dependable equipment and replacement parts</span></div>
+            </div>
+        </section>
+
+        <section class="featured">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Bestsellers</h2>
+                    <a href="shop.html" class="link">View all products→</a>
+                </div>
+                <div class="grid" id="featured-grid"></div>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Shop by categories</h2>
+                </div>
+                <div class="category-grid" id="category-grid"></div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container about">
+                <h2>About Us</h2>
+                <p>At Tailor’s Depot, we believe great craftsmanship starts with the right tools and materials. Whether you are sewing from home, studying fashion design, or running a busy commercial workshop, our mission is to make quality sewing equipment and fabrics accessible, affordable, and reliable.</p>
+            </div>
+        </section>
+    </main>
+    
+    
+    <footer class="site-footer">
+        <div class="container">
+            <p><strong>Tailor’s Depot</strong> - Fabrics, Notion & Sewing Equipment.</p>
+            <p>&copy; <span id="year"></span> Tailor’s Depot. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ---Cart drawer--- -->
+     <div class="overlay" data-cart-close></div>
+     <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+        <div class="cart-head">
+            <h2>Your cart</h2>
+            <button class="icon-btn" data-cart-close aria-label="Close cart">x</button>
+        </div>
+        <ul class="cart-items" id="cart-items"></ul>
+        <div class="cart-foot">
+            <div class="cart-total"><span>Total</span><strong id="cart-total">GHc 0.00</strong></div>
+            <button class="btn btn-block" data-checkout>Checkout</button>
+        </div>
+     </aside>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/home.js"></script>
+
+
+</body>
+</html>
